@@ -3,9 +3,15 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=arzun24&label=Profile%20views&color=0e75b6&style=flat" alt="arzun24" /> </p>
 
-- 👯 I’m looking to forward to collaborate on **Machine Learning projects**
+- 🔭 I’m currently learning **Java,HTML,C,Python.**
 
-- 📫 How to reach me **linkedin.com/in/shrijita-mondal-265625372**
+- 👯 I’m looking forward to collaborate on **Machine Learning projects**
+
+- 💬 Ask me about **Python,Java,HTML,C**
+
+- 📫 How to reach me **https://www.linkedin.com/in/shrijita-mondal-265625372/**
+
+- ⚡ Fun fact **3rd year CSE — fueled by code, caffeine, and deadlines.**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
