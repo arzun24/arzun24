@@ -9,7 +9,7 @@
 
 - 💬 Ask me about **Python,Java,HTML,C**
 
-- 📫 How to reach me **https://www.linkedin.com/in/shrijita-mondal-265625372/**
+- 📫 How to reach me **[Linkedin](https://www.linkedin.com/in/shrijita-mondal-265625372/)**
 
 - ⚡ Fun fact **3rd year CSE — fueled by code, caffeine, and deadlines.**
 
